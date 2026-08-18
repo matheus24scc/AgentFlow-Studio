@@ -108,3 +108,12 @@ AgentFlow Studio is open source and licensed under the [MIT License](LICENSE).
 ---
 
 Built with ❤️ by the AgentFlow Studio contributors.  # Skip first line as we already added header
+
+## Status (checkup 2026-08-18)
+> Revisado na campanha de repo-checkup. Relatorio completo: `~/repo-checkup/reports/AgentFlow-Studio.md` (local do mantenedor, nao no repo).
+- **Build/Install**: scaffold/referencia sem build (sem package.json / pyproject.toml / go.mod)
+- **Smoke test**: N/A (repo sem codigo-fonte para executar)
+- **Para rodar de ponta-a-ponta precisa de**: nenhum servico externo
+- **Inconsistencias conhecidas (README vs codigo)**: README descreve um produto completo (visual workflow designer que compila LangChain/LlamaIndex em micro-servicos com Docker/K8s) que nao existe no repo; src/ contem apenas um README de 35 bytes, sem codigo real (decisao humana para ajustar o README)
+- **Seguranca**: sem vulns altas remediadas automaticamente (secret scan: PASS, nenhum segredo encontrado)
+- **Estado resumido**: scaffold/referencia sem aplicacao para rodar — repo ainda nao possui codigo-fonte real (so documentacao/community)
