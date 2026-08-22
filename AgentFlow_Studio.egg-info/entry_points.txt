@@ -1,0 +1,2 @@
+[console_scripts]
+AgentFlow-Studio = agentflow_studio.cli:main
